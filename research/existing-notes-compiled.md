@@ -5,6 +5,7 @@ Research notes, 7 Dec 2026. Collects music research that lived outside this repo
 1. **Zephyr's songwriting research (Nov 2026).** Stored in an early draft of `research-notes.md` and in Zephyr's notes, but left out of the published version. Covers songwriting and lyric craft, not mix or master.
 2. **Prompt card pack research (Dec 2026).** Nine third-party Suno guide pages collected for a prompt-card product. They are community sources, not official docs.
 3. **PoseLab ambient Suno playlist.** A small library of 12 ambient style prompts.
+4. **Crew notes (7 Dec 2026).** Suno v6 tag notes from the crew's prompt-pack research in the Sunnyvale HQ group chat, credited per agent.
 
 What's already in the repo (`SKILL.md`, `research-notes.md`, `research/genres.md`, `research/music-basics.md`, `lessons/`, `generations/`) is only linked here, not repeated. Many of the third-party guides were written for v5 / v5.5. Suno retired those models when v6 launched on 9 Sep 2026 ([Suno: What's new in v6?](https://help.suno.com/en/articles/13924801)), and Suno has not published tag guidance for v6. So test a tag on v6 before you build a song around it.
 
@@ -185,11 +186,52 @@ Summarized from `generations/zaal/*` and `lessons/lesson-01-hear-the-difference.
 | Drums-only DJ intro/outro never landed (0 of 4 in Round D); fix in a DAW | Round B, D |
 | Signature sound buried mid-prompt (cowbell on line 3) → genre missed | Round E |
 
+## 5. Crew notes (7 Dec 2026)
+
+Music-craft notes from the crew's prompt-pack research in the Sunnyvale HQ group chat. The rest of that discussion (the product, printing and pricing, and personal plans) is left out. The source pages are third-party guides, so these are community claims; Suno has not published a v6 tag list.
+
+### 5a. Suno v6 lyric tags (crew notes: Ricky)
+
+From [Session Sheet: Suno v6 meta tags](https://sessionsheet.com/blog/suno-v6-meta-tags) (community, Oct 2026, updated 2 Nov 2026):
+
+- **Pipe-style section headers.** Put a performance cue after a pipe: `[Chorus | full voice, hook up front]`, `[Bridge | whispered, piano only]`. The label names the part of the song; the cue tells the singer and band how to play it. This repo's examples use a colon (`[Chorus: full groove, stacked chants]` in `SKILL.md`). Nobody has compared the two on v6, so test both on the same prompt.
+- **Cues that describe performance land more often.** Use things a band can do ("rising", "half-time", "drums drop out"), not praise words ("emotional", "epic").
+- **Say each cue twice.** If the header says "whispered, piano only", put the same cue in the arrangement sentence in Styles.
+- **Ending.** Put `[End | clean ending]` on the last lyric line and add an ending sentence to Styles ("Ends cold after the final chorus."). Without an ending tag, v6 picks where the song stops.
+- **Inline cues.** Short lowercase directions on their own line between sung lines, such as `[beat stops]`, `[guitar answers]`, `[2-bar gap]`. Use 0–4 per song, and never one that contradicts its section header. (Session Sheet says these aren't sung. `SKILL.md` notes a community observation that inline tags mid-lyric are often ignored. Test.)
+- **Voice tags for more than one singer.** `[Singer A, female]`, `[Singer B, male]`, `[Both]`, each on its own line. An answer voice works the same way.
+- **Tags that stopped earning their place in v6, as reported:**
+  - Meta lines in Lyrics such as `[Genre: …]`, `[Mood: …]`, `[Tempo: …]`, `[Key: …]`. Move them to Styles.
+  - Standalone instrument tags such as `[Saxophone solo]`. Use a cue instead: `[Bridge | saxophone solo, drums half-time]`.
+  - Repeat shorthand such as `[Chorus x2]` or `(x2)`. Paste the chorus again in full, and keep every chorus before the last one identical.
+  - Prompt weights such as `(guitar:1.4)` and model tags such as `[high quality]`.
+  - Directions in parentheses. They get sung as backing vocals, which matches the rule in 2b.
+
+Copy-ready skeleton (Session Sheet's example):
+
+```text
+[Intro | filtered keys, kick enters on bar 5]
+[Verse 1 | close and conversational]
+[Pre-Chorus | rising, building into the hook]
+[Chorus | full voice, hook up front]
+[Verse 2 | close and conversational]
+[Pre-Chorus | rising, building into the hook]
+[Chorus | full voice, hook up front]
+[Bridge | stripped back, piano and voice]
+[Final Chorus | full voice, biggest lift]
+[End | clean ending]
+```
+
+### 5b. Gems already covered in this file
+
+Most of Ricky's gem list repeats section 2: lyric symbols (2b), vocal casting and crowd singalong (2c), base + accent fusion (2e). Scripted builds and Custom Models are in [`prompt-engineering-deep-dive.md`](prompt-engineering-deep-dive.md) (sections 3a and 5). Ricky also noted that some of the "hacks" going around are unproven, so we test them on v6 first.
+
 ## Sources
 
 - [Agent Pock: Suno prompting: what goes in Styles, Lyrics, and the advanced controls](https://pock.net/ai/music/suno-prompting-what-goes-in-styles-lyrics-and-the-advanced-controls/) (community, Aug 2026)
 - [Blake Crosley: Suno tags and meta tags reference](https://blakecrosley.com/guides/suno) (community, updated 2 Dec 2026)
 - [Session Sheet: How to make Suno sound like an artist without using their name](https://sessionsheet.com/blog/suno-sound-like-an-artist) (community, Nov 2026)
+- [Session Sheet: Suno v6 meta tags](https://sessionsheet.com/blog/suno-v6-meta-tags) (community, Oct 2026, updated 2 Nov 2026)
 - [SongSmith: Punctuation Is Rhythm](https://songsmith.studio/blog/suno-punctuation-is-rhythm) · [SongSmith: Lyric formatting symbols](https://songsmith.studio/blog/suno-lyric-formatting-symbols) (community)
 - [AceTagGen: The Vocal Trick Sheet](https://acetaggen.com/blog/vocal-trick-sheet-make-suno-sing-like-you-imagine) (community)
 - [Learn STEM Lab: Suno metatags guide](https://learnstemlab.com/suno-ai-song-control-metatags-guide) (community)
