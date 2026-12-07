@@ -80,3 +80,9 @@ Sources and verification notes for the skill in this repo. Compiled 22 Nov 2026.
 - https://www.tonedraft.com/en/blog/suno-ai-prompt-guide-2026 (character limits, tag-count “sweet spot”)
 - https://create.routenote.com/blog/producer-profile-pharrell-williams/ (Neptunes craft profile)
 - https://www.reddit.com/r/udiomusic/comments/1fupzja/new_feature_style_reduction_tell_udio_that_you/ (Udio staff Style Reduction announcement)
+
+## Later research (7 Dec 2026)
+
+- [`research/existing-notes-compiled.md`](research/existing-notes-compiled.md): earlier songwriting research and third-party Suno guides collected from outside the repo.
+- [`research/prompt-engineering-deep-dive.md`](research/prompt-engineering-deep-dive.md): deeper prompting research, with sources.
+- [`research/production-post-processing.md`](research/production-post-processing.md): post-generation production research, with sources, including per-platform loudness targets.

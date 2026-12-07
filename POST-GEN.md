@@ -33,6 +33,7 @@ Starting checklist for what happens after generation. Draft for Zaal to shape. L
 ## 6. Master
 
 - Streaming: about -14 LUFS integrated, true peak below -1 dBTP.
+- Per-platform targets and the stem, artifact and vocal steps: see [`research/production-post-processing.md`](research/production-post-processing.md).
 - Listen on headphones, small speakers and a phone. If it only works slammed, fix the mix.
 
 ## 7. Release pack
