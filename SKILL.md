@@ -407,3 +407,10 @@ Generator "remaster" can clean a print. A release still wants stems or a WAV in 
 ## Sources
 
 Primary and official sources are listed in `research-notes.md` beside this skill. Prefer those over recycled "Suno god prompt" blogs. When a claim is only community-reported, say so.
+
+## Deeper reading in this repo
+
+- [`research/prompt-engineering-deep-dive.md`](research/prompt-engineering-deep-dive.md): style-prompt order and weight, extra metatags, lyric punctuation and symbols, sliders and editing tools, translating "sounds like [artist]" without the name, an iteration workflow, and a failure-mode table. Read it when a prompt keeps missing or the user wants finer control.
+- [`research/production-post-processing.md`](research/production-post-processing.md): stem export and checking, DAW arrangement fixes, diagnosing artifacts (shimmer, sibilance, resonance, bleed, baked reverb), EQ and compression on AI stems, the vocal chain, stereo and mono, reference matching, humanizing, and loudness targets for Spotify, Apple Music, YouTube and Audius. Read it when finishing a generated track.
+- [`research/existing-notes-compiled.md`](research/existing-notes-compiled.md): older songwriting and prompting research collected from outside the repo, including the Phoenix / Thomas Mars lyric approach.
+- [`research/genres.md`](research/genres.md) and [`research/music-basics.md`](research/music-basics.md): genre tempo, rhythm and signature sounds, and the six building blocks of a track.
