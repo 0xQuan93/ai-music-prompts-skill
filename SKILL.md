@@ -191,7 +191,7 @@ Models do not run your plugin chain. Translate the technique into audible langua
 
 ## Lyric metatag cheat sheet
 
-Put each tag **alone on its line**. No leading/trailing spaces. Inline tags mid-lyric are often ignored (community observation). Tags are generally case-insensitive.
+Put each tag **alone on its line**. No leading/trailing spaces. Tags are generally case-insensitive. Suno has not published a v6 tag list; section syntax below is community-reported — treat tags as biases, not hard switches.
 
 **Structure (most reliable):**
 
@@ -222,14 +222,28 @@ Put each tag **alone on its line**. No leading/trailing spaces. Inline tags mid-
 [Fade In] / [Fade Out]
 ```
 
-**Per-section direction** (community pattern, not an official syntax guarantee):
+**Per-section direction** (community pattern, not an official syntax guarantee). Two common forms — colon (this repo's older examples) and pipe (crew / Session Sheet notes for v6). Nobody here has A/B tested them on the same prompt yet; pick one style per song and stick to it:
 
 ```text
 [Chorus: full groove, stacked chants]
 [Bridge: no drums, raw close vocal]
 [Build: chopped vocals, rising tension]
 [Final Chorus: distorted drums, heavy bass, exposed lead]
+
+[Chorus | full voice, hook up front]
+[Bridge | whispered, piano only]
+[End | clean ending]
 ```
+
+Cues that name something a band can do ("rising", "half-time", "drums drop out") land more often than praise words ("emotional", "epic"). Say the important cue twice: once in the section header and once in the style block's arrangement sentence.
+
+**Ending (community, v6):** put `[End]` or `[End | clean ending]` on the last lyric line, and add an ending sentence to Style ("Ends cold after the final chorus."). Without an ending tag, v6 often picks where the song stops.
+
+**Voice tags for more than one singer** (community): `[Singer A, female]`, `[Singer B, male]`, `[Both]` — each on its own line. An answer voice works the same way. Full copy-paste example: [`examples/v6-pipe-headers.md`](examples/v6-pipe-headers.md).
+
+**Inline cues** between sung lines (`[beat stops]`, `[2-bar gap]`): Session Sheet says use 0–4 per song and never contradict the section header. This skill still treats mid-lyric inline tags as often ignored — test before relying on them.
+
+**v6 tags that stopped earning their place** (community reports; move these to Style instead): `[Genre: …]`, `[Mood: …]`, `[Tempo: …]`, `[Key: …]` in Lyrics; standalone `[Saxophone solo]` (prefer `[Bridge | saxophone solo, drums half-time]`); `[Chorus x2]` / `(x2)` shorthand (paste the chorus again in full); prompt weights like `(guitar:1.4)`; quality fluff like `[high quality]`. Parentheses still read as backing vocals — that part is useful, not a bug.
 
 **Backing vocals:** put doubles and answers in `(parentheses)` on their own line or after the lead — documented on Udio; often works in Suno too.
 

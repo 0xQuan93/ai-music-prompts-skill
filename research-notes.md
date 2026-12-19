@@ -83,6 +83,12 @@ Sources and verification notes for the skill in this repo. Compiled 22 Nov 2026.
 
 ## Later research (7 Dec 2026)
 
-- [`research/existing-notes-compiled.md`](research/existing-notes-compiled.md): earlier songwriting research and third-party Suno guides collected from outside the repo.
+- [`research/existing-notes-compiled.md`](research/existing-notes-compiled.md): earlier songwriting research and third-party Suno guides collected from outside the repo. Section 5a holds the crew's Suno v6 pipe-header / ending / voice-tag notes.
 - [`research/prompt-engineering-deep-dive.md`](research/prompt-engineering-deep-dive.md): deeper prompting research, with sources.
 - [`research/production-post-processing.md`](research/production-post-processing.md): post-generation production research, with sources, including per-platform loudness targets.
+
+## Distilled into the skill (19 Dec 2026)
+
+- `SKILL.md` lyric metatag cheat sheet now covers pipe-style section headers, ending tags, multi-singer voice tags, and v6 tags that stopped earning their place (still labeled community).
+- Copy-paste example: [`examples/v6-pipe-headers.md`](examples/v6-pipe-headers.md).
+- Local / CI check: [`scripts/validate.sh`](scripts/validate.sh).

@@ -41,7 +41,7 @@ Leave space; mute the stabs under the vocal.
 
 **Exclude / Style Reduction:** trap 808 glides, crowded sample loops, long hall reverb, orchestral layers
 
-More complete examples — including a WaveWarZ battle-style track and a dark atmospheric trap prompt — live in `SKILL.md` and `examples/dark-trap.md`.
+More complete examples — including a WaveWarZ battle-style track, a dark atmospheric trap prompt, and a Suno v6 pipe-header / dual-voice skeleton — live in `SKILL.md`, `examples/dark-trap.md`, and `examples/v6-pipe-headers.md`.
 
 ## Suno v6 notes (as of September 2026)
 
@@ -57,7 +57,9 @@ Platform features change. Prefer official help pages linked in `research-notes.m
 
 - `SKILL.md` — the skill (when to use, prompt template, producer lenses, mix vocabulary, metatag cheat sheet, example prompts, DAW checklist)
 - `research-notes.md` — sources and a verified-vs-folklore table
-- `examples/dark-trap.md` — a complete dark atmospheric trap prompt
+- `examples/dark-trap.md` — a complete dark atmospheric trap prompt (colon-style section tags)
+- `examples/v6-pipe-headers.md` — Suno v6 pipe-style headers, ending tag, and two voice tags (community pattern; copy-paste ready)
+- `scripts/validate.sh` — zero-dependency check for required files, SKILL frontmatter, example structure, generation folders, and relative markdown links
 - `generations/` - a log of real tracks made with the skill: exact inputs, settings, takes, and lessons (starting with Zaal's Generation 1)
 - `songs/INDEX.md` - song index and Suno credit ledger: how every song was made, what it cost, what was done after
 - `research/genres.md` - genre guide: tempo, rhythm, signature sounds and Suno starters for techno, trance, dubstep, UK garage, DnB, amapiano, baile funk, phonk and more
@@ -68,6 +70,14 @@ Platform features change. Prefer official help pages linked in `research-notes.m
 - `research/production-post-processing.md` - finishing an AI export: stems, arrangement fixes, artifact diagnosis, EQ and compression, vocal chain, stereo, reference matching, humanizing, loudness targets per platform (Spotify, Apple Music, YouTube, Audius)
 - `POST-GEN.md` - draft checklist for turning a generated clip into a finished song
 - `LICENSE` — MIT
+
+## Validate locally
+
+```bash
+./scripts/validate.sh
+```
+
+Same script runs in GitHub Actions on push and pull request to `main`. No npm/pip installs — bash only.
 
 ## License
 

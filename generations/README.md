@@ -37,4 +37,8 @@ Keep it honest: if a tag did nothing, say so. That is the useful part.
 | Zaal (BetterCallZaal) | [003](zaal/gen-003-club-workout-bangers/) | Rep Count / Red Line | Club transformation | 4 songs generated, auto-reviewed, 20 credits |
 | Zaal (BetterCallZaal) | [Round B](zaal/round-b-wavewarz-red-line-dj/) | WaveWarZ Red Line DJ | Club transformation | 2 tracks generated, auto-reviewed, 10 credits |
 | Zaal (BetterCallZaal) | [Round C](zaal/round-c-wavewarz-open-floor/) | WaveWarZ Open Floor | Story lyrics (WaveWarZ, The ZAO, open source) | 2 tracks generated, auto-reviewed, 10 credits |
+| Zaal (BetterCallZaal) | [Round D](zaal/round-d-patch-it-live/) | Patch It Live (lore Ch. 5) | UK garage / lore comeback | 4 tracks generated, auto-reviewed, 20 credits |
 | Zaal (BetterCallZaal) | [Round E](zaal/round-e-static-rising/) | Static Rising (lore Ch. 4) | Drift phonk (genre rotation) | 2 tracks generated, auto-reviewed, 10 credits |
+| Zaal (BetterCallZaal) | [Round F](zaal/round-f-genre-sampler/) | Genre sampler (5 genres, 10 tracks) | Genre rotation | 10 tracks, Zaal listening, 50 credits |
+| Zaal (BetterCallZaal) | [Round G](zaal/round-g-crown-the-wave/) | Crown the Wave (lore Ch. 7) | Drum and bass | 2 tracks, Zaal listening, 10 credits |
+| Zaal (BetterCallZaal) | [Round H](zaal/round-h-hearth-heat/) | Hearth Heat | Deep house | 2 tracks, Zaal listening, 10 credits |
