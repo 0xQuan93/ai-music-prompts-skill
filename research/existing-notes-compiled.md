@@ -222,6 +222,8 @@ Copy-ready skeleton (Session Sheet's example):
 [End | clean ending]
 ```
 
+Distilled into the skill: `SKILL.md` lyric metatag cheat sheet, plus a full WaveWarZ-flavored prompt in [`examples/v6-pipe-headers.md`](../examples/v6-pipe-headers.md).
+
 ### 5b. Gems already covered in this file
 
 Most of Ricky's gem list repeats section 2: lyric symbols (2b), vocal casting and crowd singalong (2c), base + accent fusion (2e). Scripted builds and Custom Models are in [`prompt-engineering-deep-dive.md`](prompt-engineering-deep-dive.md) (sections 3a and 5). Ricky also noted that some of the "hacks" going around are unproven, so we test them on v6 first.
