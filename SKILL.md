@@ -255,6 +255,22 @@ Cues that name something a band can do ("rising", "half-time", "drums drop out")
 - Mirror the style block in the tags: if you promised a drumless bridge, tag it and write like it.
 - If a word is mispronounced, respell or hyphenate and regenerate the section rather than padding the style field.
 
+**Phoenix / Thomas Mars lyric craft** (distilled from Zephyr's study of Phoenix songs + Mars interviews; see [`research/existing-notes-compiled.md`](research/existing-notes-compiled.md) §1b). Use when early lyric drafts feel "too AI" or too plot-driven — more detail is not the same as more nuance:
+
+- **Sound before explanation.** Find the phrase's music first (sung nonsense over the groove is fine); then land words inside that mouthfeel. Unusual phrasing can stay if it fits the chords.
+- **Cut the connecting tissue.** Keep emotionally charged images; drop the narrator line that explains why they belong together. Ambiguity is not arbitrary word salad — the words still have to sit on the music.
+- **Concrete objects over stock metaphors.** Ordinary specifics create friction; props in a tidy story do not.
+- **One plain hook anchors stranger verses.** Not every line needs to be cryptic. The chorus can be direct while verses leave gaps.
+- **Feeling can contradict the groove.** Withdrawal inside an upbeat track does not need a final confession.
+
+Quick lyric pass before pasting into Suno:
+
+1. Read the chorus aloud with no music — can you chant it?
+2. Cut any line that explains a feeling the image already shows.
+3. Replace stock metaphors with concrete objects.
+4. Keep one plain hook line; let verses be stranger.
+5. Check syllables per line fit the groove (long lines get rushed).
+
 Suggested starting shape (adapt, don’t transcribe): hook tease 4 bars; verse 8; optional lift 4; chorus 8; verse 8; chorus 8; transformation 8; altered final hook 8–16.
 
 ## Example prompts
@@ -389,7 +405,7 @@ WAVEZ ON
 
 ## Post-generation mix/master checklist (DAW)
 
-Generator "remaster" can clean a print. A release still wants stems or a WAV in a real session, plus a reference track in the same genre.
+Generator "remaster" can clean a print. A release still wants stems or a WAV in a real session, plus a reference track in the same genre. For the full pick → export → artifact → loudness path (including stem sum-check and per-platform targets), use [`POST-GEN.md`](POST-GEN.md).
 
 1. **Import & organize.** WAV (or tempo-locked WAV / stems) at the session rate. Name and color tracks. Do not start processing a messy session (CLA).
 2. **Reference.** Level-match a commercial reference. Note kick/bass weight, vocal height, and chorus lift — not just loudness.
@@ -411,12 +427,32 @@ Generator "remaster" can clean a print. A release still wants stems or a WAV in 
 ## Working loop
 
 1. Pick one lens and one emotional tension.
-2. Write the style block (short, concrete, contrast included).
-3. Write lyrics with matching metatags; hook first.
-4. Generate two or more takes (Suno: consider v6 for a tight brief, v6-wild to explore, then refine on v6). Style Influence up, Variety at 0 when the prompt is deliberate.
+2. Write the style block (short, concrete, contrast included). Put the signature sound near the front; 5–8 descriptors beat a long adjective pile.
+3. Write lyrics with matching metatags; hook first. Run the Phoenix lyric pass above when drafts feel plotty or generic.
+4. Generate two or more takes (Suno: v6 for a tight brief, v6-wild to explore, then refine on v6). Defaults from our logs: **Variety 0**, **Style Influence ~0.8**, **Weirdness 0.5**. Style Influence at 0.95 made vocals busier and more artifact-prone.
 5. Keep the take with the best performance, not the busiest arrangement.
-6. Cover / Remaster / section edit, or pull stems and finish in the DAW.
-7. Change one variable per iteration.
+6. Cover / Remaster / Replace Section / plain-language edit, or pull stems and finish via [`POST-GEN.md`](POST-GEN.md).
+7. Change one variable per iteration. Log it.
+
+### When a take misses
+
+Compact table from [`research/prompt-engineering-deep-dive.md`](research/prompt-engineering-deep-dive.md) §9 and our generation logs. Change one row at a time.
+
+| Symptom | Likely cause | Fix |
+| --- | --- | --- |
+| Generic "genre wallpaper" | Too few real descriptors, or loose Style Influence | Add instrument / drum / bass / era detail; raise Style Influence toward 0.8 |
+| Wrong genre dominates | Wanted genre listed second, or niche next to a broad tag | Put wanted genre first; reinforce with its signature instrument; Exclude the dominant genre |
+| Unwanted element keeps appearing | "no X" in Styles, or Exclude only reduces | Move to Exclude as a bare term; if it persists, cut in post |
+| Vocals on an instrumental | Relied on text instead of the toggle | Instrumental toggle + Exclude vocals |
+| Too many vocals / chops | Model fills space; long lyric | Short lyric, instrumental tags, Exclude vocal processing, mute chops in the DAW |
+| Extra hook repeats | Model stretches hooks | Write the hook fewer times; cut repeats in post |
+| Reverb on "raw close vocal" | Model adds space to exposed vocals | Remove FX in Studio, or de-reverb in the DAW |
+| Short DJ intro/outro | Model starts/ends on vocals | Loop drums-only bars to 16/32 in the DAW |
+| Mispronounced name | Spelling read literally | Phonetic respelling; regenerate the section |
+| Song ends abruptly / runs on | No end cue | `[Outro]` + `[End]`; ending sentence in Style |
+| Style drifted from what you typed | Variety above 0, or v6-wild | Variety 0; use v6 for tight briefs |
+| Generation rejected | Artist name or filtered word | Remove the name; describe the sound |
+| Busy, artifact-prone vocals | Style Influence too high | Lower to ~0.8 |
 
 ## Sources
 
@@ -424,7 +460,8 @@ Primary and official sources are listed in `research-notes.md` beside this skill
 
 ## Deeper reading in this repo
 
-- [`research/prompt-engineering-deep-dive.md`](research/prompt-engineering-deep-dive.md): style-prompt order and weight, extra metatags, lyric punctuation and symbols, sliders and editing tools, translating "sounds like [artist]" without the name, an iteration workflow, and a failure-mode table. Read it when a prompt keeps missing or the user wants finer control.
-- [`research/production-post-processing.md`](research/production-post-processing.md): stem export and checking, DAW arrangement fixes, diagnosing artifacts (shimmer, sibilance, resonance, bleed, baked reverb), EQ and compression on AI stems, the vocal chain, stereo and mono, reference matching, humanizing, and loudness targets for Spotify, Apple Music, YouTube and Audius. Read it when finishing a generated track.
-- [`research/existing-notes-compiled.md`](research/existing-notes-compiled.md): older songwriting and prompting research collected from outside the repo, including the Phoenix / Thomas Mars lyric approach.
+- [`POST-GEN.md`](POST-GEN.md): pick → export → stem check → artifact diagnosis → mix → per-platform loudness → release pack. Use this after generation.
+- [`research/prompt-engineering-deep-dive.md`](research/prompt-engineering-deep-dive.md): style-prompt order and weight, extra metatags, lyric punctuation and symbols, sliders and editing tools, translating "sounds like [artist]" without the name, full iteration workflow, and the expanded failure-mode table. Read it when a prompt keeps missing or the user wants finer control.
+- [`research/production-post-processing.md`](research/production-post-processing.md): fuller stem, EQ, vocal-chain, humanizing, and loudness detail behind `POST-GEN.md`.
+- [`research/existing-notes-compiled.md`](research/existing-notes-compiled.md): older songwriting and prompting research collected from outside the repo (Phoenix lyric source material in §1b; crew v6 tags in §5a).
 - [`research/genres.md`](research/genres.md) and [`research/music-basics.md`](research/music-basics.md): genre tempo, rhythm and signature sounds, and the six building blocks of a track.

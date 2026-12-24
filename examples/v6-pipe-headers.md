@@ -74,5 +74,5 @@ crown the floor before the drop
 
 - Keep every chorus before the last one identical; paste it again rather than writing `[Chorus x2]`.
 - Do not put genre / mood / tempo / key tags in Lyrics — those belong in Style.
-- After generation, finish levels in a DAW (see the mix/master checklist in `SKILL.md`). Don't try to prompt a LUFS number into the model.
+- After generation, finish levels in a DAW (see `POST-GEN.md` and the mix/master checklist in `SKILL.md`). Don't try to prompt a LUFS number into the model.
 - Source trail: crew notes in `research/existing-notes-compiled.md` §5a (Session Sheet / Sunnyvale HQ, community).

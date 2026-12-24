@@ -92,3 +92,9 @@ Sources and verification notes for the skill in this repo. Compiled 22 Nov 2026.
 - `SKILL.md` lyric metatag cheat sheet now covers pipe-style section headers, ending tags, multi-singer voice tags, and v6 tags that stopped earning their place (still labeled community).
 - Copy-paste example: [`examples/v6-pipe-headers.md`](examples/v6-pipe-headers.md).
 - Local / CI check: [`scripts/validate.sh`](scripts/validate.sh).
+
+## Distilled into the skill (24 Dec 2026)
+
+- [`POST-GEN.md`](POST-GEN.md) graduated from draft: stem sum-check, artifact diagnosis table, vocal repair order, arrangement fixes from our logs, and per-platform loudness — distilled from [`research/production-post-processing.md`](research/production-post-processing.md).
+- `SKILL.md` lyric notes now include the Phoenix / Thomas Mars craft (sound before explanation, cut connective tissue, concrete objects, one plain hook) from [`research/existing-notes-compiled.md`](research/existing-notes-compiled.md) §1b.
+- `SKILL.md` working loop gained our slider defaults (Variety 0, Style Influence ~0.8) and a compact "when a take misses" failure table from [`research/prompt-engineering-deep-dive.md`](research/prompt-engineering-deep-dive.md) §9.
