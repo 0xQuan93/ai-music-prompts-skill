@@ -23,7 +23,7 @@ Already condensed in `SKILL.md` as the "Club transformation" lens. The fuller ve
 
 Zephyr's note: this is a synthesis across her records, not a formula Charli XCX claims for every song.
 
-### 1b. The Phoenix / Thomas Mars lyric approach (not yet in the repo)
+### 1b. The Phoenix / Thomas Mars lyric approach
 
 From a study of seven Phoenix songs read alongside Thomas Mars interviews ([LPM interview](https://www.lpm.org/music/2017-06-01/phoenixs-thomas-mars-weve-been-trying-to-create-our-own-language-from-the-start), [Pitchfork interview](https://pitchfork.com/features/interview/7667-phoenix/)):
 
@@ -44,6 +44,8 @@ From a study of seven Phoenix songs read alongside Thomas Mars interviews ([LPM 
 - [ ] Replace stock metaphors with concrete objects.
 - [ ] Keep one plain, direct hook line. Let the verses be stranger.
 - [ ] Check the syllables per line fit the groove (see the punctuation section below).
+
+Distilled into the skill (24 Dec 2026): `SKILL.md` lyric writing notes + the quick lyric pass before pasting into Suno.
 
 ### 1c. Suno-ready drafts
 

@@ -68,7 +68,7 @@ Platform features change. Prefer official help pages linked in `research-notes.m
 - `research/existing-notes-compiled.md` - older music research collected from outside the repo: Zephyr's songwriting notes (Phoenix lyric approach), the prompt card pack's Suno guides (style order, lyric symbols, vocal direction, genre blending), and a summary of what our generation logs taught us
 - `research/prompt-engineering-deep-dive.md` - deeper Suno v6 / Udio prompting: where each instruction goes, style order and weight, metatags, lyric formatting, sliders and editing tools, artist-name filtering, iteration workflow, failure modes, copy-paste templates
 - `research/production-post-processing.md` - finishing an AI export: stems, arrangement fixes, artifact diagnosis, EQ and compression, vocal chain, stereo, reference matching, humanizing, loudness targets per platform (Spotify, Apple Music, YouTube, Audius)
-- `POST-GEN.md` - draft checklist for turning a generated clip into a finished song
+- `POST-GEN.md` - practical post-generation checklist: pick, export, stem check, artifact diagnosis, mix, per-platform loudness, release pack (distilled from the production research)
 - `LICENSE` — MIT
 
 ## Validate locally

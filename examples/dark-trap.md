@@ -46,4 +46,4 @@ Use these tags on their own lines, then add lyrics under each section.
 
 - The style already asks for pockets of silence and a riser into the 808 drop; the pre-chorus tags should match that, not add a four-on-the-floor EDM build (that’s in Exclude).
 - Keep the lead dry and close in the verses so the spring-reverb bridge and stacked chorus ad-libs actually contrast.
-- After generation, finish levels in a DAW (see the mix/master checklist in `SKILL.md`). Don’t try to prompt a LUFS number into the model.
+- After generation, finish levels in a DAW (see `POST-GEN.md` and the mix/master checklist in `SKILL.md`). Don’t try to prompt a LUFS number into the model.

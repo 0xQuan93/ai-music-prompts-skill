@@ -1,6 +1,6 @@
 # Production and post-processing for AI-generated tracks
 
-Research notes, 7 Dec 2026. What to do **after** generation so a Suno export sounds like a finished record, not a demo. It extends the "Post-generation mix/master checklist" in [`SKILL.md`](../SKILL.md) and the draft checklist in [`POST-GEN.md`](../POST-GEN.md) with deeper detail on stems, artifacts, vocals, stereo, loudness per platform, reference matching, layering and humanizing.
+Research notes, 7 Dec 2026. What to do **after** generation so a Suno export sounds like a finished record, not a demo. The operational checklist lives in [`POST-GEN.md`](../POST-GEN.md) (distilled 24 Dec 2026). This file keeps the deeper detail behind that checklist and the "Post-generation mix/master checklist" in [`SKILL.md`](../SKILL.md): stems, artifacts, vocals, stereo, loudness per platform, reference matching, layering and humanizing.
 
 Labels: **Official** (platform docs), **Community** (third-party guides, mix blogs, forums), **Our logs** (our generations). The numbers below are **starting points, not rules**. Trust your ears and a level-matched reference.
 
