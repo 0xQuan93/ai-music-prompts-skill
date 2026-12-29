@@ -116,7 +116,7 @@ From [SongSmith punctuation](https://songsmith.studio/blog/suno-punctuation-is-r
 
 **Pronunciation:** respell phonetically, hyphenate syllables, spell acronyms out. Udio documents this (official, [Prompt Like a Master](https://help.udio.com/en/articles/10716541-prompt-like-a-master)). Our logs: "The ZAO" was sung "ZAY-oh" and "Desire" until we spelled it "The Zow", which landed 3 of 4 in Round D.
 
-**Lyric craft:** sound before explanation, concrete images, leave the connecting tissue out, one plain hook. See [`existing-notes-compiled.md`](existing-notes-compiled.md#1b-the-phoenix--thomas-mars-lyric-approach-not-yet-in-the-repo).
+**Lyric craft:** Quan's house default is vibe-first (mouthfeel over plot). Phoenix / Thomas Mars craft (sound before explanation, concrete images, leave the connecting tissue out, one plain hook) is the fix when drafts go plotty — see [`existing-notes-compiled.md`](existing-notes-compiled.md#1b-the-phoenix--thomas-mars-lyric-approach) and `SKILL.md`.
 
 ## 5. Controls around the prompt
 

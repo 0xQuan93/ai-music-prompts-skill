@@ -98,3 +98,9 @@ Sources and verification notes for the skill in this repo. Compiled 22 Nov 2026.
 - [`POST-GEN.md`](POST-GEN.md) graduated from draft: stem sum-check, artifact diagnosis table, vocal repair order, arrangement fixes from our logs, and per-platform loudness — distilled from [`research/production-post-processing.md`](research/production-post-processing.md).
 - `SKILL.md` lyric notes now include the Phoenix / Thomas Mars craft (sound before explanation, cut connective tissue, concrete objects, one plain hook) from [`research/existing-notes-compiled.md`](research/existing-notes-compiled.md) §1b.
 - `SKILL.md` working loop gained our slider defaults (Variety 0, Style Influence ~0.8) and a compact "when a take misses" failure table from [`research/prompt-engineering-deep-dive.md`](research/prompt-engineering-deep-dive.md) §9.
+
+## Distilled into the skill (29 Dec 2026)
+
+- `SKILL.md` producer lenses gained **Genre blend: base + accent** from [`research/existing-notes-compiled.md`](research/existing-notes-compiled.md) §2e, grounded in the Round E phonk miss (signature cowbell buried; story lyric pulled off-genre).
+- `SKILL.md` lyric notes now state Quan's **vibe-first (mouthfeel over plot)** house stance for WaveWarZ / club tracks; Phoenix craft stays the fix for plotty drafts.
+- Failure table rows for missing signature sound and two-genre mush; copy-paste example: [`examples/genre-blend-phonk.md`](examples/genre-blend-phonk.md).
