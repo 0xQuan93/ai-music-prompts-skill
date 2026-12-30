@@ -161,6 +161,8 @@ with [ACCENT genre] [signature instrument or chord style],
 
 Our own Round E fits this: drift phonk missed because the cowbell (the signature part) sat on line 3 of the style and a long story lyric pulled the result toward a vocal song.
 
+Distilled into the skill (29 Dec 2026): `SKILL.md` "Genre blend: base + accent" module + failure-table rows; copy-paste retry in [`examples/genre-blend-phonk.md`](../examples/genre-blend-phonk.md) (vibe-first short chant, cowbell in the identity line).
+
 ### 2f. Claims we are not adopting
 
 - `[Hyper-Realistic]`, `[Minimal Variation]`, `[Sustained]`, `[Background Music]` as "quality unlock" or "loop lock" tags ([APIPASS](https://apipass.dev/blogs/suno-v5-v5-5-prompt-hacks-templates)): no official support found. Treat as folklore.

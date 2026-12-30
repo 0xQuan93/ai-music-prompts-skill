@@ -170,6 +170,29 @@ One major turn: drumless bridge, chopped-vocal build, or distorted finale.
 Bright surface, uneasy undertow.
 ```
 
+### Genre blend: base + accent
+
+Equal-weight genre lists blur into a middle average (community guides; see [`research/existing-notes-compiled.md`](research/existing-notes-compiled.md) §2e). Our Round E miss fits the same pattern: the phonk signature (808 cowbell) sat mid-style, and a long story lyric pulled the take toward a vocal track instead of instrumental-leaning drift phonk.
+
+**Rules:**
+
+- **Base** owns drums, tempo, and production skeleton. Beat-driven styles (drill, house, trap, DnB, phonk) usually want to be the base.
+- **Accent** is one signature instrument, chord flavour, or vocal tone from the second genre — not a second full genre paragraph.
+- Blend **two** genres, not three or four. One tempo: the base's.
+- Skip "fusion" / "meets". Write `X with Y [instrument]` and put the signature sound in the **identity line**.
+- One shared mood word ("dark", "warm", "dreamy") can glue them; Exclude what the base usually adds that this blend should not have.
+
+**Module:**
+
+```text
+[BASE genre] with [ACCENT signature instrument or chord style], [BPM].
+[Base drums / bass detail]. [Accent part named again near the front].
+[Shared mood word]. [Vocal casting — or "mostly instrumental" if the base is texture-led].
+[Arrangement contrast]. [Production feel].
+```
+
+Copy-paste example: [`examples/genre-blend-phonk.md`](examples/genre-blend-phonk.md).
+
 ## Mix/master vocabulary → prompt descriptors
 
 Models do not run your plugin chain. Translate the technique into audible language:
@@ -255,7 +278,9 @@ Cues that name something a band can do ("rising", "half-time", "drums drop out")
 - Mirror the style block in the tags: if you promised a drumless bridge, tag it and write like it.
 - If a word is mispronounced, respell or hyphenate and regenerate the section rather than padding the style field.
 
-**Phoenix / Thomas Mars lyric craft** (distilled from Zephyr's study of Phoenix songs + Mars interviews; see [`research/existing-notes-compiled.md`](research/existing-notes-compiled.md) §1b). Use when early lyric drafts feel "too AI" or too plot-driven — more detail is not the same as more nuance:
+**Quan / WaveWarZ default — vibe-first (mouthfeel over plot).** House lyric stance for battle, club, and WaveWarZ tracks: write for how the line *feels in the mouth* on the groove, not for a tidy narrative arc. Short chantable cells, rhythmic consonants, proper nouns that hit as sonic stamps (`WaveWarZ`, `The Zow`, `red line`), and backing answers in `(parentheses)`. Prefer a few strong images and a hook you can yell with no context over verse paragraphs that explain the lore. Our Gen 3 club hooks beat Round C/E story verses on club-ready scores; long plot lyrics also pulled Round E off its instrumental genre. Lore belongs in the brief and the generation log — the lyric field is for what the singer *says* into the mic.
+
+**Phoenix / Thomas Mars lyric craft** (distilled from Zephyr's study of Phoenix songs + Mars interviews; see [`research/existing-notes-compiled.md`](research/existing-notes-compiled.md) §1b). Reach for this when a draft already went plotty or "too AI" and you need artful ambiguity — not as a replacement for the vibe-first default on battle/club tracks. More detail is not the same as more nuance:
 
 - **Sound before explanation.** Find the phrase's music first (sung nonsense over the groove is fine); then land words inside that mouthfeel. Unusual phrasing can stay if it fits the chords.
 - **Cut the connecting tissue.** Keep emotionally charged images; drop the narrator line that explains why they belong together. Ambiguity is not arbitrary word salad — the words still have to sit on the music.
@@ -266,9 +291,9 @@ Cues that name something a band can do ("rising", "half-time", "drums drop out")
 Quick lyric pass before pasting into Suno:
 
 1. Read the chorus aloud with no music — can you chant it?
-2. Cut any line that explains a feeling the image already shows.
-3. Replace stock metaphors with concrete objects.
-4. Keep one plain hook line; let verses be stranger.
+2. Cut any line that explains a feeling the image (or the groove) already shows.
+3. Replace stock metaphors with concrete objects or sonic stamps.
+4. Keep one plain hook line; let verses be stranger — or cut verses entirely on texture-led genres.
 5. Check syllables per line fit the groove (long lines get rushed).
 
 Suggested starting shape (adapt, don’t transcribe): hook tease 4 bars; verse 8; optional lift 4; chorus 8; verse 8; chorus 8; transformation 8; altered final hook 8–16.
@@ -426,9 +451,9 @@ Generator "remaster" can clean a print. A release still wants stems or a WAV in 
 
 ## Working loop
 
-1. Pick one lens and one emotional tension.
-2. Write the style block (short, concrete, contrast included). Put the signature sound near the front; 5–8 descriptors beat a long adjective pile.
-3. Write lyrics with matching metatags; hook first. Run the Phoenix lyric pass above when drafts feel plotty or generic.
+1. Pick one lens and one emotional tension. For two-genre briefs, pick base + one accent (see Genre blend above).
+2. Write the style block (short, concrete, contrast included). Put the signature sound in the **identity line**; 5–8 descriptors beat a long adjective pile.
+3. Write lyrics vibe-first (mouthfeel over plot) with matching metatags; hook first. Run the Phoenix lyric pass when drafts feel plotty or generic; on texture-led genres, keep the lyric to a short chant or go mostly instrumental.
 4. Generate two or more takes (Suno: v6 for a tight brief, v6-wild to explore, then refine on v6). Defaults from our logs: **Variety 0**, **Style Influence ~0.8**, **Weirdness 0.5**. Style Influence at 0.95 made vocals busier and more artifact-prone.
 5. Keep the take with the best performance, not the busiest arrangement.
 6. Cover / Remaster / Replace Section / plain-language edit, or pull stems and finish via [`POST-GEN.md`](POST-GEN.md).
@@ -442,6 +467,8 @@ Compact table from [`research/prompt-engineering-deep-dive.md`](research/prompt-
 | --- | --- | --- |
 | Generic "genre wallpaper" | Too few real descriptors, or loose Style Influence | Add instrument / drum / bass / era detail; raise Style Influence toward 0.8 |
 | Wrong genre dominates | Wanted genre listed second, or niche next to a broad tag | Put wanted genre first; reinforce with its signature instrument; Exclude the dominant genre |
+| Signature sound missing (e.g. no cowbell on "phonk") | Signature buried mid-style; long story lyric pulled toward a vocal song | Name the signature in the identity line; cut lyric to a short chant or instrumental; see Genre blend + Round E |
+| Two genres blur into mush | Equal-weight genre list, or "X meets Y" fluff | Base + one accent instrument; one tempo; Exclude the unwanted base defaults |
 | Unwanted element keeps appearing | "no X" in Styles, or Exclude only reduces | Move to Exclude as a bare term; if it persists, cut in post |
 | Vocals on an instrumental | Relied on text instead of the toggle | Instrumental toggle + Exclude vocals |
 | Too many vocals / chops | Model fills space; long lyric | Short lyric, instrumental tags, Exclude vocal processing, mute chops in the DAW |
@@ -463,5 +490,6 @@ Primary and official sources are listed in `research-notes.md` beside this skill
 - [`POST-GEN.md`](POST-GEN.md): pick → export → stem check → artifact diagnosis → mix → per-platform loudness → release pack. Use this after generation.
 - [`research/prompt-engineering-deep-dive.md`](research/prompt-engineering-deep-dive.md): style-prompt order and weight, extra metatags, lyric punctuation and symbols, sliders and editing tools, translating "sounds like [artist]" without the name, full iteration workflow, and the expanded failure-mode table. Read it when a prompt keeps missing or the user wants finer control.
 - [`research/production-post-processing.md`](research/production-post-processing.md): fuller stem, EQ, vocal-chain, humanizing, and loudness detail behind `POST-GEN.md`.
-- [`research/existing-notes-compiled.md`](research/existing-notes-compiled.md): older songwriting and prompting research collected from outside the repo (Phoenix lyric source material in §1b; crew v6 tags in §5a).
+- [`research/existing-notes-compiled.md`](research/existing-notes-compiled.md): older songwriting and prompting research collected from outside the repo (Phoenix lyric source material in §1b; genre blend base + accent in §2e; crew v6 tags in §5a).
 - [`research/genres.md`](research/genres.md) and [`research/music-basics.md`](research/music-basics.md): genre tempo, rhythm and signature sounds, and the six building blocks of a track.
+- [`examples/genre-blend-phonk.md`](examples/genre-blend-phonk.md): base + accent style with vibe-first WaveWarZ lyrics (Round E phonk retry pattern).

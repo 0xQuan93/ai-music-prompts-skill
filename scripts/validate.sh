@@ -33,6 +33,7 @@ REQUIRED_ROOT=(
   LICENSE
   examples/dark-trap.md
   examples/v6-pipe-headers.md
+  examples/genre-blend-phonk.md
   songs/INDEX.md
   generations/README.md
   lessons/lesson-01-hear-the-difference.md
